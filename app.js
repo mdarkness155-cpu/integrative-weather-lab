@@ -39,5 +39,5 @@ async function fetchWeather(lat, lon, cityName) {
 
 fetchButton.addEventListener("click", () => {
   const [lat, lon] = citySelect.value.split(",").map(Number);
-  fetchWeather(lat, lon);
+  fetchWeather(lat, lon, citySelect.options[citySelect.selectedIndex].text);
 });
