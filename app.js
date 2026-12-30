@@ -27,7 +27,7 @@ async function fetchWeather(lat, lon, cityName) {
     }
 
     output.innerHTML = `
-      <strong>Current Weather</strong><br>
+      <strong>Current Weather in ${cityName}</strong><br>
       Temperature: ${weather.temperature} °C<br>
       Wind Speed: ${weather.windspeed} km/h
     `;
