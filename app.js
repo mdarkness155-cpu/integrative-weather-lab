@@ -2,7 +2,7 @@ const citySelect = document.getElementById("city");
 const fetchButton = document.getElementById("fetchButton");
 const output = document.getElementById("output");
 
-async function fetchWeather(lat, lon) {
+async function fetchWeather(lat, lon, cityName) {
   output.className = "";
   output.textContent = "Loading weather data...";
 
