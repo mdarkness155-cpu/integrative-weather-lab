@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #dceeff, #eef5ff);
+      color: #18324b;
+    }
+    main {
+      width: min(100%, 480px);
+      padding: 28px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(24, 50, 75, 0.12);
+    }
+    h1 { margin-top: 0; }
+    label { display: block; margin: 18px 0 8px; font-weight: bold; }
+    select, button {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    select { border: 1px solid #aabaca; background: white; }
+    button {
+      margin-top: 14px;
+      border: 0;
+      background: #1769aa;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover { background: #105487; }
+    #output {
+      margin-top: 20px;
+      padding: 16px;
+      border-radius: 10px;
+      background: #f2f7fc;
+      line-height: 1.6;
+      min-height: 60px;
+    }
+    .error { color: #a32121; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Weather Dashboard</h1>
+    <p>Select a city to view its current weather information.</p>
+
+    <label for="city">Choose a city</label>
+    <select id="city">
+      <option value="14.5995,120.9842">Manila</option>
+      <option value="51.5072,-0.1276">London</option>
+      <option value="35.6762,139.6503">Tokyo</option>
+    </select>
+
+    <button id="fetchButton" type="button">Fetch Weather</button>
+    <div id="output" aria-live="polite">Weather information will appear here.</div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
