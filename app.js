@@ -2,7 +2,7 @@ const citySelect = document.getElementById("city");
 const fetchButton = document.getElementById("fetchButton");
 const output = document.getElementById("output");
 
-async function fetchWeather(lat, lon) {
+async function fetchWeather(lat, lon, cityName) {
   output.className = "";
   output.textContent = "Loading weather data...";
 
@@ -27,7 +27,7 @@ async function fetchWeather(lat, lon) {
     }
 
     output.innerHTML = `
-      <strong>Current Weather</strong><br>
+      <strong>Current Weather in ${cityName}</strong><br>
       Temperature: ${weather.temperature} °C<br>
       Wind Speed: ${weather.windspeed} km/h
     `;
@@ -39,5 +39,5 @@ async function fetchWeather(lat, lon) {
 
 fetchButton.addEventListener("click", () => {
   const [lat, lon] = citySelect.value.split(",").map(Number);
-  fetchWeather(lat, lon);
+  fetchWeather(lat, lon, citySelect.options[citySelect.selectedIndex].text);
 });
