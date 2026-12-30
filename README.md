@@ -1,7 +1,7 @@
 # Integrative Weather Lab
 
-**Student Name:** [Your Name]  
-**Section:** [Your Section]
+**Student Name:** Erika E. Delfin
+**Section:** LFCA322E019
 
 This project is a simple weather dashboard that retrieves current weather information from the Open-Meteo REST API and displays the temperature and wind speed for a selected city.
 
