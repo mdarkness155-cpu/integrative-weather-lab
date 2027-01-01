@@ -6,7 +6,7 @@ async function fetchWeather(lat, lon, cityName) {
   output.className = "";
   output.textContent = "Loading weather data...";
 
-  const url = "https://api.open-meteo.com/invalid-url";
+  const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current_weather=true`;
 
   try {
     const response = await fetch(url);
